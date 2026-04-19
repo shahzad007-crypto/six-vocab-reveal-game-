@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 5 Lesson B - Geotourism in Action</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .hidden { display: none; }
+        .missing-input { border-color: #ef4444 !important; background-color: #fef2f2; }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen p-4 md:p-8 font-sans">
+
+    <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200">
+        <!-- Header -->
+        <header class="bg-indigo-800 text-white p-6">
+            <h1 class="text-xl md:text-2xl font-bold">General Foundation Program – Level 4</h1>
+            <h2 class="text-lg opacity-90">Geotourism in Action: Three Success Stories</h2>
+            <div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4 text-sm bg-indigo-900/40 p-4 rounded-lg">
+                <div class="flex flex-col">
+                    <label class="text-indigo-200 font-semibold mb-1">Student Name</label>
+                    <input type="text" id="name" placeholder="Enter Name" class="p-1 rounded text-gray-800 outline-none">
+                </div>
+                <div class="flex flex-col">
+                    <label class="text-indigo-200 font-semibold mb-1">Group & Date</label>
+                    <input type="text" id="groupDate" placeholder="Group / Date" class="p-1 rounded text-gray-800 outline-none">
+                </div>
+                <div class="md:col-span-2 text-center pt-2">
+                    <div id="topScore" class="font-bold text-yellow-300 text-lg">Score: - / 26</div>
+                </div>
+            </div>
+        </header>
+
+        <form id="quizForm" class="p-6 space-y-10">
+            
+            <!-- Questions 1-6: Headings -->
+            <section>
+                <h3 class="bg-indigo-100 p-2 font-bold text-indigo-900 border-l-4 border-indigo-700 mb-4">Questions 1-6: Matching Headings</h3>
+                <p class="text-sm text-gray-600 mb-4 italic">Choose a title (1-6) for each paragraph. Write ONLY the number.</p>
+                <div class="bg-gray-50 p-4 rounded mb-6 border border-gray-200 text-sm grid grid-cols-1 md:grid-cols-2 gap-2">
+                    <p>1. The Goals of EWN</p>
+                    <p>2. Enhancement of Tourist Experience</p>
+                    <p>3. The Establishment of EWN</p>
+                    <p>4. Three Women Trekkers</p>
+                    <p>5. Tourists’ Experience of oil impact</p>
+                    <p>6. How the Ecolodge operates</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="flex items-center space-x-2"><span>1. Paragraph A =</span> <span class="font-bold">2</span> <span class="text-xs text-gray-400 italic">(Example)</span></div>
+                    <div class="flex items-center space-x-2">
+                        <label class="w-40">2. Paragraph B&C =</label>
+                        <input type="text" name="q2" data-ans="6" class="border p-1 w-16 text-center rounded">
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <label class="w-40">3. Paragraph D =</label>
+                        <input type="text" name="q3" data-ans="5" class="border p-1 w-16 text-center rounded">
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <label class="w-40">4. Paragraph E =</label>
+                        <input type="text" name="q4" data-ans="4" class="border p-1 w-16 text-center rounded">
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <label class="w-40">5. Paragraph F =</label>
+                        <input type="text" name="q5" data-ans="3" class="border p-1 w-16 text-center rounded">
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <label class="w-40">6. Paragraph G&H =</label>
+                        <input type="text" name="q6" data-ans="1" class="border p-1 w-16 text-center rounded">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Questions 7-16: T/F/NG -->
+            <section>
+                <h3 class="bg-indigo-100 p-2 font-bold text-indigo-900 border-l-4 border-indigo-700 mb-4">Questions 7-16: TRUE / FALSE / NOT GIVEN</h3>
+                <div class="space-y-3">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between border-b pb-2">
+                        <span class="text-sm">7. Moi Vicente was a teenager when he became a community leader.</span>
+                        <select name="q7" data-ans="T" class="border p-1 rounded w-32"><option value="">Select</option><option value="T">TRUE</option><option value="F">FALSE</option><option value="NG">NOT GIVEN</option></select>
+                    </div>
+                    <div class="flex flex-col md:flex-row md:items-center justify-between border-b pb-2">
+                        <span class="text-sm">8. Though the Ecolodge is traditionally built, there is electricity in it.</span>
+                        <select name="q8" data-ans="T" class="border p-1 rounded w-32"><option value="">Select</option><option value="T">TRUE</option><option value="F">FALSE</option><option value="NG">NOT GIVEN</option></select>
+                    </div>
+                    <div class="flex flex-col md:flex-row md:items-center justify-between border-b pb-2">
+                        <span class="text-sm">9. Visitors do not get any training in survival skills in the rainforests.</span>
+                        <select name="q9" data-ans="F" class="border p-1 rounded w-32"><option value="">Select</option><option value="T">TRUE</option><option value="F">FALSE</option><option value="NG">NOT GIVEN</option></select>
+                    </div>
+                    <div class="flex flex-col md:flex-row md:items-center justify-between border-b pb-2">
+                        <span class="text-sm">10. 'Toxic tour' is the most favourite of the visitors.</span>
+                        <select name="q10" data-ans="NG" class="border p-1 rounded w-32"><option value="">Select</option><option value="T">TRUE</option><option value="F">FALSE</option><option value="NG">NOT GIVEN</option></select>
+                    </div>
+                    <div class="flex flex-col md:flex-row md:items-center justify-between border-b pb-2">
+                        <span class="text-sm">11. Nepal has tourist history of less than a century.</span>
+                        <select name="q11" data-ans="T" class="border p-1 rounded w-32"><option value="">Select</option><option value="T">TRUE</option><option value="F">FALSE</option><option value="NG">NOT GIVEN</option></select>
+                    </div>
+                    <div class="flex flex-col md:flex-row md:items-center justify-between border-b pb-2">
+                        <span class="text-sm">12. 3 Sisters Adventure Trekking is operated by females for females.</span>
+                        <select name="q12" data-ans="T" class="border p-1 rounded w-32"><option value="">Select</option><option value="T">TRUE</option><option value="F">FALSE</option><option value="NG">NOT GIVEN</option></select>
+                    </div>
+                    <div class="flex flex-col md:flex-row md:items-center justify-between border-b pb-2">
+                        <span class="text-sm">13. EWN provides training program to Nepalese women trekking guides.</span>
+                        <select name="q13" data-ans="T" class="border p-1 rounded w-32"><option value="">Select</option><option value="T">TRUE</option><option value="F">FALSE</option><option value="NG">NOT GIVEN</option></select>
+                    </div>
+                    <div class="flex flex-col md:flex-row md:items-center justify-between border-b pb-2">
+                        <span class="text-sm">14. After training, trainees get an apprenticeship for three months.</span>
+                        <select name="q14" data-ans="T" class="border p-1 rounded w-32"><option value="">Select</option><option value="T">TRUE</option><option value="F">FALSE</option><option value="NG">NOT GIVEN</option></select>
+                    </div>
+                    <div class="flex flex-col md:flex-row md:items-center justify-between border-b pb-2">
+                        <span class="text-sm">15. All program graduates discontinue education and start business.</span>
+                        <select name="q15" data-ans="F" class="border p-1 rounded w-32"><option value="">Select</option><option value="T">TRUE</option><option value="F">FALSE</option><option value="NG">NOT GIVEN</option></select>
+                    </div>
+                    <div class="flex flex-col md:flex-row md:items-center justify-between border-b pb-2">
+                        <span class="text-sm">16. Most tourists prefer guides from 3 Sisters Adventure Trekking.</span>
+                        <select name="q16" data-ans="NG" class="border p-1 rounded w-32"><option value="">Select</option><option value="T">TRUE</option><option value="F">FALSE</option><option value="NG">NOT GIVEN</option></select>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Questions 17-21: Short Answers -->
+            <section>
+                <h3 class="bg-indigo-100 p-2 font-bold text-indigo-900 border-l-4 border-indigo-700 mb-4">Questions 17-21: Short Answer & Gap Fill</h3>
+                <div class="space-y-4">
+                    <div class="flex flex-col">
+                        <label class="text-sm mb-1">17. What does ‘Anangu’ mean? (Max 2 words)</label>
+                        <input type="text" name="q17" data-ans="the people" class="border p-2 rounded w-full md:w-64">
+                    </div>
+                    <div class="flex flex-col">
+                        <label class="text-sm mb-1">18. What is an essential element of cultural pride for Anangu people?</label>
+                        <input type="text" name="q18" data-ans="traditional culture" class="border p-2 rounded w-full md:w-64">
+                    </div>
+                    <div class="flex flex-col">
+                        <label class="text-sm mb-1">19. What is Tjukurpa for the Anangu?</label>
+                        <input type="text" name="q19" data-ans="the law" class="border p-2 rounded w-full md:w-64">
+                    </div>
+                    <div class="flex flex-col">
+                        <label class="text-sm mb-1">20. Throwing a spear and making fire are examples of ____________.</label>
+                        <input type="text" name="q20" data-ans="survival skills" class="border p-2 rounded w-full md:w-64">
+                    </div>
+                    <div class="flex flex-col">
+                        <label class="text-sm mb-1">21. Tourists have to respect ____________ while experiencing Aboriginal culture.</label>
+                        <input type="text" name="q21" data-ans="local customs" class="border p-2 rounded w-full md:w-64">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Questions 22-26: Summary -->
+            <section>
+                <h3 class="bg-indigo-100 p-2 font-bold text-indigo-900 border-l-4 border-indigo-700 mb-4">Questions 22-26: Summary Completion</h3>
+                <div class="flex flex-wrap justify-center gap-2 mb-4 p-4 bg-yellow-50 border rounded text-xs font-bold uppercase text-yellow-800">
+                    <span>incentives</span><span>ecotourism</span><span>dangers</span><span>significant</span><span>community</span><span>efforts</span><span>employment</span><span>electricity</span>
+                </div>
+                <div class="leading-loose text-gray-700 text-sm md:text-base">
+                    A lot of (22) <input type="text" name="q22" data-ans="efforts" class="border-b border-indigo-300 outline-none w-24 text-center"> are being made to maintain local cultures and environment today. Huaorani Ecolodge is one among them. Moi Vicente realised the (23) <input type="text" name="q23" data-ans="dangers" class="border-b border-indigo-300 outline-none w-24 text-center"> caused to the local culture by the oil industry. He understood that (24) <input type="text" name="q24" data-ans="ecotourism" class="border-b border-indigo-300 outline-none w-28 text-center"> could help preserve his culture. Residents use (25) <input type="text" name="q25" data-ans="electricity" class="border-b border-indigo-300 outline-none w-24 text-center"> produced by solar panels. Tourists also visit (26) <input type="text" name="q26" data-ans="community" class="border-b border-indigo-300 outline-none w-24 text-center"> markets.
+                </div>
+            </section>
+
+            <!-- Final Submission -->
+            <div class="flex flex-col items-center py-10 border-t">
+                <div id="status" class="hidden text-red-600 font-bold mb-4 bg-red-50 px-4 py-2 rounded border border-red-200">
+                    Answer all 25 remaining questions before submitting.
+                </div>
+                <button type="button" id="submitBtn" class="bg-indigo-700 hover:bg-indigo-800 text-white font-bold py-4 px-12 rounded-full shadow-lg transition-all active:scale-95">
+                    Submit Final Answers
+                </button>
+                
+                <div id="resultBox" class="hidden mt-8 text-center bg-indigo-50 border-2 border-indigo-700 p-8 rounded-2xl w-full max-w-sm shadow-xl">
+                    <h5 class="text-xl font-bold text-indigo-900 mb-2">Well Done!</h5>
+                    <div id="finalScore" class="text-6xl font-black text-indigo-700">0 / 26</div>
+                    <p class="text-gray-500 mt-4 italic text-sm">Your teacher will provide the correct answers and feedback shortly.</p>
+                </div>
+            </div>
+        </form>
+
+        <footer class="bg-gray-100 p-4 text-center text-xs text-gray-400 uppercase tracking-widest">
+            Unit 5 Lesson B Reading Assessment Interactive
+        </footer>
+    </div>
+
+    <script>
+        const quizForm = document.getElementById('quizForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const resultBox = document.getElementById('resultBox');
+        const finalScoreText = document.getElementById('finalScore');
+        const topScore = document.getElementById('topScore');
+        const status = document.getElementById('status');
+
+        submitBtn.addEventListener('click', () => {
+            const inputs = quizForm.querySelectorAll('input[name^="q"], select[name^="q"]');
+            let answered = 0;
+            let score = 1; // Start with 1 for the example Paragraph A
+
+            inputs.forEach(input => {
+                input.classList.remove('missing-input');
+                const val = input.value.trim().toLowerCase();
+                const correct = input.dataset.ans.toLowerCase();
+
+                if (val !== "") {
+                    answered++;
+                    // Basic scoring logic
+                    if (val === correct) {
+                        score++;
+                    } else if (input.name === 'q17' && (val === 'the people' || val === 'people')) {
+                        score++;
+                    }
+                } else {
+                    input.classList.add('missing-input');
+                }
+            });
+
+            if (answered < 25) { // 25 inputs + 1 example = 26 total
+                status.classList.remove('hidden');
+                status.innerText = `Please answer all questions. (${25 - answered} remaining)`;
+                return;
+            }
+
+            // Success state
+            status.classList.add('hidden');
+            finalScoreText.innerText = `${score} / 26`;
+            topScore.innerText = `Score: ${score} / 26`;
+            resultBox.classList.remove('hidden');
+            submitBtn.disabled = true;
+            submitBtn.classList.add('opacity-50', 'cursor-not-allowed');
+
+            // Lock all inputs
+            inputs.forEach(i => i.disabled = true);
+            document.getElementById('name').disabled = true;
+            document.getElementById('groupDate').disabled = true;
+            
+            resultBox.scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
